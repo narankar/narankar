@@ -67,7 +67,7 @@ Founder and Co-host, [the OxAI Podcast](https://linktr.ee/oxaipodcast), the firs
 Chief of Staff, [Oxbridge AIx](https://www.oxbridgeaix.uk/), a leading AI incubator and accelerator across Oxford and Cambridge,
 whose finalists have raised more than $50 million.
 
-Research Analyst, authority.inc. I oversee research on the signals shaping demand, customer priorities, competition and growth.
+Previously Research Analyst, authority.inc. I oversaw research on the signals shaping demand, customer priorities, competition and growth.
 
 **Selected talks (non-exhaustive)**
 
